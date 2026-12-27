@@ -123,10 +123,10 @@ jobs:
         uses: actions/cache@v5
         with:
           path: target
-          key: ${{ matrix.target }}-cargo-target
+          key: ${{ matrix.target }}-cargo-target-1.100.1
 
       - name: Setup | Rust
-        uses: dtolnay/rust-toolchain@stable
+        uses: dtolnay/rust-toolchain@1.100.1
         with:
           targets: ${{ matrix.target }}
 
