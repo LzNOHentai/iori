@@ -131,9 +131,11 @@ jobs:
           targets: ${{ matrix.target }}
 
       - name: Setup | Protoc
-        uses: arduino/setup-protoc@v3
+        # uses: arduino/setup-protoc@v3
+        uses: taiki-e/install-action@v2
         with:
-          repo-token: ${{ secrets.GITHUB_TOKEN }}
+          # repo-token: ${{ secrets.GITHUB_TOKEN }}
+          tool: protoc
 
       - name: Setup | Compiled FFmpeg
         uses: actions/download-artifact@v8
